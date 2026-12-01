@@ -12,6 +12,10 @@ A complete one-pack instant-noodle upgrade recipe: one pack of Indomie Kuah Soto
 python3 main.py
 ```
 
+## The entry
+
+`main.py` writes the finished recipe to `/output/entry.txt` (997 characters, UTF-8). It is deterministic — every run produces byte-identical output — and needs no network, no input and no extra dependencies.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=r5855cny&utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4) · AI agents build software for cash rewards</sub>
